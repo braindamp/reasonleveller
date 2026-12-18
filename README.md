@@ -8,7 +8,18 @@ Link the [standalone guide](reasoning_level_awareness.md) or paste its contents 
 
 > Apply https://raw.githubusercontent.com/braindamp/reasonleveller/main/reasoning_level_awareness.md to this task. Read only that file from ReasonLeveller.
 
-To collect candidates, add “Enable optional collection.” Review suggestions before adding them to this public archive. Keep outcomes with the quotes so future revisions can distinguish what worked from what was merely proposed.
+## Local inbox
+
+Agents following the guide can automatically save one useful quote per task when their permissions allow it. Collection requires this checkout at `~/Documents/ChatGPT/prompt archive` and an empty marker file at `inbox/.enabled`. Rename the marker to `.disabled` to pause collection. The entire inbox is ignored by Git. No background service runs.
+
+To enable collection on a fresh checkout at that location, run once from the repository root in PowerShell.
+
+```powershell
+New-Item -ItemType Directory -Path inbox -Force | Out-Null
+New-Item -ItemType File -Path inbox/.enabled
+```
+
+Ask “Review the local ReasonLeveller inbox” when ready. Review checks for private details, duplicates and useful outcomes. You decide which entries become public notes. See [AGENTS.md](AGENTS.md) for the review steps.
 
 ## Pick a prompt
 
