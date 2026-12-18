@@ -1,0 +1,29 @@
+# ReasonLeveller
+
+A working archive of prompts for choosing how much reasoning to spend on a task. The first version is a reference you consult on demand. You control the reasoning setting.
+
+## Pick a prompt
+
+| What you need | Suggested setting | Copy from |
+| --- | --- | --- |
+| Carry out an agreed plan and collect open questions | Medium | [002 · Implementation](prompts/002-implementation.md) |
+| Challenge preliminary findings before a consequential decision | Extra High | [001 · Critical review](prompts/001-review.md) |
+
+Set the level in your client if available. Copy the reusable prompt and fill in the brackets. The labels come from the original notes. A prompt alone cannot verify or change the client's setting.
+
+### Ask an LLM to choose for you
+
+Give it this repository and the following request.
+
+> Read AGENTS.md and the prompt index in README.md. My task is [task]. The plan or findings so far are [context]. The cost of getting this wrong is [impact]. My limits are [time, credits, tools]. Recommend the lowest adequate reasoning level, explain why in one sentence, and return a ready-to-paste prompt. Include what would justify escalating or stepping back down. Stop before doing the task.
+
+For example, implement an agreed export format on Medium. If two optional naming conventions remain open, batch them for later. If the plan could overwrite existing exports, pause that step and flag the risk immediately. Once the decision is settled, resume implementation on Medium.
+
+## Where this could go
+
+1. **On demand, available now.** Look up or adapt a prompt for the task at hand.
+2. **Proactive advice.** A future intermediary could compare the task with the known reasoning setting and suggest a change.
+3. **Bounded autonomy.** An agent could adjust effort within user-defined limits.
+4. **Closed-loop resource management.** With permission, use outcomes, credit balances, replenishment patterns and expected demand to recommend which tasks to advance or defer.
+
+Only the first stage is in scope today. The rest are brainstorming notes. See [AGENTS.md](AGENTS.md) for the instructions to give an LLM working with this archive.
