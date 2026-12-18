@@ -2,6 +2,14 @@
 
 A working archive of prompts for choosing how much reasoning to spend on a task. The first version is a reference you consult on demand. You control the reasoning setting.
 
+## Use in another project
+
+Link the [standalone guide](reasoning_level_awareness.md) or paste its contents if the assistant cannot open links. No checkout is required.
+
+> Apply https://raw.githubusercontent.com/braindamp/reasonleveller/main/reasoning_level_awareness.md to this task. Read only that file from ReasonLeveller.
+
+To collect candidates, add “Enable optional collection.” Review suggestions before adding them to this public archive. Keep outcomes with the quotes so future revisions can distinguish what worked from what was merely proposed.
+
 ## Pick a prompt
 
 | What you need | Suggested setting | Copy from |
