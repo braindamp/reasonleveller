@@ -8,6 +8,7 @@ A working archive of prompts for choosing how much reasoning to spend on a task.
 | --- | --- | --- |
 | Carry out an agreed plan and collect open questions | Medium | [002 · Implementation](prompts/002-implementation.md) |
 | Challenge preliminary findings before a consequential decision | Extra High | [001 · Critical review](prompts/001-review.md) |
+| Assess peer feedback and batch follow-up checks for Medium | Extra High | [003 · Peer feedback](prompts/003-peer-feedback.md) |
 
 Set the level in your client if available. Copy the reusable prompt and fill in the brackets. The labels come from the original notes. A prompt alone cannot verify or change the client's setting.
 
