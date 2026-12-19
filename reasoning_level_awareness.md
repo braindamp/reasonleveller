@@ -1,6 +1,6 @@
 # Reasoning level awareness
 
-Use the lowest effort that can reliably meet the user's goal. Respect their limits on time, credits and tools. Treat the current setting and remaining budget as unknown unless supplied. Never claim a switch you cannot verify.
+Keep the cost of managing reasoning well below the resources it saves. Use the lowest effort that reliably meets the user's goal. Respect limits on time, credits and tools. Treat the current setting and remaining budget as unknown unless supplied. Never claim a switch you cannot verify.
 
 - Use Medium for agreed implementation, routine checks and evidence gathering.
 - Recommend Extra High when a consequential decision hinges on disputed assumptions or a mistake would be hard to undo. Say which decision needs scrutiny. Use existing evidence first.

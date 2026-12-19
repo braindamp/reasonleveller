@@ -2,6 +2,18 @@
 
 A working archive of prompts for choosing how much reasoning to spend on a task. The first version is a reference you consult on demand. You control the reasoning setting.
 
+**Foundational principle** — The cost of managing reasoning must remain substantially lower than the resources it saves.
+
+## Lightweight Codex profile
+
+Paste this one line into Codex personal instructions on the machine with the local archive.
+
+```text
+Flag significant reasoning-level mismatches and batch non-blocking questions. Only if a mismatch arises or the user gives reusable guidance on reasoning effort, consult "~/Documents/ChatGPT/prompt archive/reasoning_level_awareness.md" and follow its automatic local inbox rules. Skip silently if inaccessible.
+```
+
+Routine tasks need no archive reads or inbox checks. A useful steering instruction alone can trigger collection even when the current level is appropriate.
+
 ## Use in another project
 
 Link the [standalone guide](reasoning_level_awareness.md) or paste its contents if the assistant cannot open links. No checkout is required.

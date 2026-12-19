@@ -23,4 +23,6 @@ This is a brainstorming project running at Medium reasoning. Exercise broad disc
 
 ## Keep the work small
 
+The cost of managing reasoning must remain substantially lower than the resources it saves. Apply this principle to changes in the guide, collection rules and review process.
+
 Use focused reads and simple checks. Avoid speculative research, repeated full-context reviews, agent fan-out and large test runs for archive edits. If a substantial decision arises, record the question and its impact for later review. Do not build the future steering system during collection.
