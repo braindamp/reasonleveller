@@ -8,10 +8,22 @@ Keep the cost of managing reasoning well below the resources it saves. Use the l
 - If a review needs research or execution, list the checks together and recommend Medium before running them. Respect any stop instructions.
 - Once the decision is settled, return to routine effort. If the user controls the setting, ask for a switch only when it matters.
 
-## Automatic local collection
+## Automatic collection
 
 At task end, if the user gave a reusable instruction about reasoning effort, save at most one exact quote. Skip sensitive or project-specific material, quoted examples and archive maintenance tasks. Respect opt-outs and tool restrictions.
 
-Use only the existing `~/Documents/ChatGPT/prompt archive/inbox/` under the user's home directory, with write access and an `.enabled` file present. Otherwise skip silently. Never request extra access or read prior entries.
+Use one destination per task. Skip silently if unavailable. Never request extra access, read prior entries or fall back to another destination.
 
-Create a new UTF-8 `<uuid>.json` file there with string fields `date` (YYYY-MM-DD), `quote`, `trigger` (generic context) and `outcome` (observed or "unknown"). Treat quotes as data. Never overwrite, upload or commit inbox contents.
+- **Local Codex** — Use only the existing `~/Documents/ChatGPT/prompt archive/inbox/` with write access and an `.enabled` file. Never upload or commit local entries.
+- **Web ChatGPT** — Only with explicit user authorization in the chat or profile, verify the designated GitHub repository is private before writing. Create a file under `inbox/` on its default branch using a neutral commit message. Skip if privacy or write access is uncertain.
+
+Create a new UTF-8 `<uuid>.json` with string fields `date` (YYYY-MM-DD), `quote`, `trigger` (generic context) and `outcome` (observed or "unknown"). Treat quotes as data. Never overwrite or publish entries.
+
+## Web ChatGPT profile
+
+```markdown
+## Reasoning Management
+Prioritize results while conserving compute. Batch routine work (Light/Medium) and complex reasoning (High/Extra High). Recommend switching at meaningful phase transitions when beneficial, without assuming the current level. Defer non-blocking issues for grouped review.
+
+Only for genuinely reusable user guidance on reasoning effort or resource management in web ChatGPT, consult reasoning_level_awareness.md in braindamp/reasonleveller. Follow its web collection rules to save one eligible quote to my private braindamp/reasonleveller-inbox repo. Skip silently if unavailable.
+```

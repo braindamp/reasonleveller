@@ -17,6 +17,17 @@ For reusable user guidance on reasoning or resource management, follow "~/Docume
 
 Routine tasks need no archive reads or inbox checks. A useful steering instruction alone can trigger collection even when the current level is appropriate.
 
+## Web ChatGPT profile
+
+For the owner of the [private inbox](https://github.com/braindamp/reasonleveller-inbox), paste this into ChatGPT custom instructions. The chat needs a GitHub integration that can verify private visibility and create files there. Other users should substitute their own private repository.
+
+```markdown
+## Reasoning Management
+Prioritize results while conserving compute. Batch routine work (Light/Medium) and complex reasoning (High/Extra High). Recommend switching at meaningful phase transitions when beneficial, without assuming the current level. Defer non-blocking issues for grouped review.
+
+Only for genuinely reusable user guidance on reasoning effort or resource management in web ChatGPT, consult reasoning_level_awareness.md in braindamp/reasonleveller. Follow its web collection rules to save one eligible quote to my private braindamp/reasonleveller-inbox repo. Skip silently if unavailable.
+```
+
 ## Use in another project
 
 Link the [standalone guide](reasoning_level_awareness.md) or paste its contents if the assistant cannot open links. No checkout is required.
@@ -34,7 +45,9 @@ New-Item -ItemType Directory -Path inbox -Force | Out-Null
 New-Item -ItemType File -Path inbox/.enabled
 ```
 
-Ask “Review the local ReasonLeveller inbox” when ready. Review checks for private details, duplicates and useful outcomes. You decide which entries become public notes. See [AGENTS.md](AGENTS.md) for the review steps.
+## Review both inboxes on demand
+
+From the local archive with GitHub access, ask “Review both ReasonLeveller inboxes.” Pending quotes stay in their original inbox. The review groups duplicates across both sources, flags sensitive details and recommends public notes for your approval. No scheduled review, automatic publication or synchronization runs. See [AGENTS.md](AGENTS.md) for the review steps.
 
 ## Pick a prompt
 
