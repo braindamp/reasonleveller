@@ -6,10 +6,13 @@ A working archive of prompts for choosing how much reasoning to spend on a task.
 
 ## Lightweight Codex profile
 
-Paste this one line into Codex personal instructions on the machine with the local archive.
+Paste this into Codex personal instructions on the machine with the local archive.
 
-```text
-Flag significant reasoning-level mismatches and batch non-blocking questions. Only if a mismatch arises or the user gives reusable guidance on reasoning effort, consult "~/Documents/ChatGPT/prompt archive/reasoning_level_awareness.md" and follow its automatic local inbox rules. Skip silently if inaccessible.
+```markdown
+## Reasoning Management
+Prioritize results while conserving compute. Batch routine work (Light/Medium) and complex reasoning (High/Extra High). Recommend switching at meaningful phase transitions when beneficial, without assuming the current level. Defer non-blocking issues for grouped review.
+
+For reusable user guidance on reasoning or resource management, follow "~/Documents/ChatGPT/prompt archive/reasoning_level_awareness.md" inbox instructions. Skip silently if inaccessible.
 ```
 
 Routine tasks need no archive reads or inbox checks. A useful steering instruction alone can trigger collection even when the current level is appropriate.

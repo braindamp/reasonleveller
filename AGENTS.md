@@ -1,6 +1,6 @@
 # Instructions for LLMs working with ReasonLeveller
 
-This is a brainstorming project running at Medium reasoning. Exercise broad discretion over small, reversible tasks. Keep resource use modest. Leave major decisions about architecture, integrations, budgets and automatic switching open for a later review.
+This is a brainstorming project. Exercise broad discretion over small, reversible tasks. Keep resource use modest. Leave major decisions about architecture, integrations, budgets and automatic switching open for a later review.
 
 ## When collecting notes
 
